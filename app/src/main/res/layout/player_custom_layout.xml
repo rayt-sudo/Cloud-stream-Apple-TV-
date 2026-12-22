@@ -424,7 +424,7 @@
         android:progressTint="#FFFFFF" 
         android:progressBackgroundTint="#33FFFFFF" 
         app:trackTint="#33FFFFFF" 
-        app:scrubberTint="#FFFFFF" />
+        app:scrubber_color="#FFFFFF" />
 
 
 
@@ -670,7 +670,7 @@
                     android:id="@id/exo_prev"
                     style="@style/ExoMediaButton.Previous"
                     android:tintMode="src_in"
-                    app:tint="#FFFFFFDark"
+                    app:tint="#FFFFFF"
                     tools:ignore="ContentDescription" />
 
 
@@ -678,7 +678,7 @@
                     android:id="@id/exo_repeat_toggle"
                     style="@style/ExoMediaButton"
                     android:tintMode="src_in"
-                    app:tint="#FFFFFFDark"
+                    app:tint="#FFFFFF"
                     tools:ignore="ContentDescription" />
 
 
@@ -686,14 +686,14 @@
                     android:id="@id/exo_next"
                     style="@style/ExoMediaButton.Next"
                     android:tintMode="src_in"
-                    app:tint="#FFFFFFDark"
+                    app:tint="#FFFFFF"
                     tools:ignore="ContentDescription" />
 
                 <ImageButton
                     android:id="@id/exo_vr"
                     style="@style/ExoMediaButton.VR"
                     android:tintMode="src_in"
-                    app:tint="#FFFFFFDark"
+                    app:tint="#FFFFFF"
                     tools:ignore="ContentDescription" />
 
                 <ImageButton
@@ -701,7 +701,7 @@
                     android:layout_width="0dp"
                     android:layout_height="0dp"
                     android:tintMode="src_in"
-                    app:tint="#FFFFFFDark"
+                    app:tint="#FFFFFF"
                     tools:ignore="ContentDescription" />
 
                 <ImageButton
@@ -709,7 +709,7 @@
                     android:layout_width="0dp"
                     android:layout_height="0dp"
                     android:tintMode="src_in"
-                    app:tint="#FFFFFFDark"
+                    app:tint="#FFFFFF"
                     tools:ignore="ContentDescription" />
             </LinearLayout>
 
@@ -1018,7 +1018,7 @@
                     style="@android:style/Widget.Material.ProgressBar.Horizontal" 
         android:progressBackgroundTint="#33FFFFFF" 
         app:trackTint="#33FFFFFF" 
-        app:scrubberTint="#FFFFFF" />
+        app:scrubber_color="#FFFFFF" />
 
                 <ProgressBar
                     android:id="@+id/player_progressbar_left_level2"
@@ -1037,7 +1037,7 @@
                     style="@android:style/Widget.Material.ProgressBar.Horizontal" 
         android:progressBackgroundTint="#33FFFFFF" 
         app:trackTint="#33FFFFFF" 
-        app:scrubberTint="#FFFFFF" />
+        app:scrubber_color="#FFFFFF" />
             </RelativeLayout>
 
 
@@ -1084,7 +1084,7 @@
                     android:progressTintMode="src_in" 
         android:progressBackgroundTint="#33FFFFFF" 
         app:trackTint="#33FFFFFF" 
-        app:scrubberTint="#FFFFFF" />
+        app:scrubber_color="#FFFFFF" />
 
                 <ProgressBar
                     android:id="@+id/player_progressbar_right_level2"
@@ -1102,7 +1102,7 @@
                     android:progressTintMode="src_in" 
         android:progressBackgroundTint="#33FFFFFF" 
         app:trackTint="#33FFFFFF" 
-        app:scrubberTint="#FFFFFF" />
+        app:scrubber_color="#FFFFFF" />
             </RelativeLayout>
         </LinearLayout>
 

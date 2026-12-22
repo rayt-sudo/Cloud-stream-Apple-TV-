@@ -66,7 +66,7 @@
         android:progressTint="#FFFFFF" 
         android:progressBackgroundTint="#33FFFFFF" 
         app:trackTint="#33FFFFFF" 
-        app:scrubberTint="#FFFFFF" />
+        app:scrubber_color="#FFFFFF" />
 
         <FrameLayout
             android:id="@+id/video_go_back_holder_holder"
