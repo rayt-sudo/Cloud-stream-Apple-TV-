@@ -12,6 +12,7 @@ import com.lagradost.cloudstream3.SearchResponse
 import com.lagradost.cloudstream3.databinding.HomeRemoveGridBinding
 import com.lagradost.cloudstream3.databinding.HomeRemoveGridExpandedBinding
 import com.lagradost.cloudstream3.databinding.HomeResultGridBinding
+import com.lagradost.cloudstream3.databinding.RtvContinueCardBinding
 import com.lagradost.cloudstream3.databinding.HomeResultGridExpandedBinding
 import com.lagradost.cloudstream3.ui.BaseAdapter
 import com.lagradost.cloudstream3.ui.BaseDiffCallback
@@ -150,6 +151,10 @@ open class HomeChildItemAdapter(
     override fun onCreateContent(parent: ViewGroup): ViewHolderState<Boolean> {
         val expanded = parent.context.isBottomLayout()
         val inflater = LayoutInflater.from(parent.context)
+        if (parent.id == R.id.home_watch_child_recyclerview) {
+            val binding = RtvContinueCardBinding.inflate(inflater, parent, false)
+            return HomeScrollViewHolderState(binding)
+        }
         val binding = if (expanded) HomeResultGridExpandedBinding.inflate(
             inflater,
             parent,

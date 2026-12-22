@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:aapt="http://schemas.android.com/aapt"
-    android:width="108dp"
-    android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-    <!-- Dark charcoal circle on pure black adaptive bg -->
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
     <path android:fillColor="#1C1C1E" android:pathData="M54,54m-31,0a31,31 0,1 1,62 0a31,31 0,1 1,-62 0"/>
-    <!-- Peach body -->
-    <path android:pathData="M42,44 C37,39 29,42 29,51 C29,60 35,67 42,71 C49,67 55,60 55,51 C55,42 47,39 42,44 Z">
+    <path android:pathData="M42,44C37,39 29,42 29,51C29,60 35,67 42,71C49,67 55,60 55,51C55,42 47,39 42,44Z">
         <aapt:attr name="android:fillColor">
             <gradient android:startX="28" android:startY="40" android:endX="56" android:endY="72" android:type="linear">
                 <item android:offset="0.0" android:color="#FF64D2FF"/>
@@ -18,8 +14,7 @@
             </gradient>
         </aapt:attr>
     </path>
-    <!-- Peach leaf -->
-    <path android:pathData="M43,42 C45,37 50,36 53,37 C52,41 48,44 43,42 Z">
+    <path android:pathData="M43,42C45,37 50,36 53,37C52,41 48,44 43,42Z">
         <aapt:attr name="android:fillColor">
             <gradient android:startX="43" android:startY="36" android:endX="53" android:endY="44" android:type="linear">
                 <item android:offset="0.0" android:color="#FF64D2FF"/>
@@ -28,8 +23,7 @@
             </gradient>
         </aapt:attr>
     </path>
-    <!-- T + V pastel gradient letters -->
-    <path android:pathData="M57,45 H69 V49 H65 V65 H61 V49 H57 Z M70,45 H74.5 L78,59 L81.5,45 H86 L80.5,65 H75.5 Z">
+    <path android:pathData="M57,45H69V49H65V65H61V49H57ZM70,45H74.5L78,59L81.5,45H86L80.5,65H75.5Z">
         <aapt:attr name="android:fillColor">
             <gradient android:startX="56" android:startY="45" android:endX="87" android:endY="65" android:type="linear">
                 <item android:offset="0.0" android:color="#FFFFFFFF"/>
