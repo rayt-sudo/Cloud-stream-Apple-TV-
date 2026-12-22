@@ -4,15 +4,20 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/download_child_episode_holder"
     android:layout_width="match_parent"
-    android:layout_height="50dp"
+    android:layout_height="wrap_content"
     android:layout_marginBottom="5dp"
     android:foreground="@drawable/outline_drawable"
     android:focusable="true"
     android:nextFocusLeft="@id/nav_rail_view"
     android:nextFocusRight="@id/download_button"
-    app:cardBackgroundColor="@color/transparent"
-    app:cardCornerRadius="@dimen/rounded_image_radius"
-    app:cardElevation="0dp">
+    app:cardBackgroundColor="#141416"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="0dp"
+        android:background="#000000"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="5dp"
+        android:padding="8dp">
 
 <!--    <androidx.core.widget.ContentLoadingProgressBar-->
 <!--        android:id="@+id/download_child_episode_progress"-->

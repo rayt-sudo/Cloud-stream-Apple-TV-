@@ -5,14 +5,18 @@
     android:id="@+id/episode_holder"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginStart="10dp"
-    android:layout_marginTop="10dp"
-    android:layout_marginEnd="10dp"
+    android:layout_marginStart="12dp"
+    android:layout_marginTop="5dp"
+    android:layout_marginEnd="12dp"
     android:foreground="@drawable/outline_drawable"
     android:focusable="true"
     android:nextFocusRight="@id/download_button"
-    app:cardBackgroundColor="?attr/boxItemBackground"
-    app:cardCornerRadius="@dimen/rounded_image_radius">
+    app:cardBackgroundColor="#141416"
+    app:cardCornerRadius="20dp"
+        android:background="#000000"
+        app:cardElevation="0dp"
+        android:layout_marginBottom="5dp"
+        android:padding="8dp">
 
 <!--    <androidx.core.widget.ContentLoadingProgressBar-->
 <!--        android:id="@+id/download_header_episode_progress"-->
@@ -30,10 +34,18 @@
         android:layout_height="wrap_content"
         android:foreground="?android:attr/selectableItemBackgroundBorderless"
         android:orientation="horizontal">
-        <!--app:cardCornerRadius="@dimen/roundedImageRadius"-->
+        <!--app:cardCornerRadius="14dp"-->
         <androidx.cardview.widget.CardView
             android:layout_width="70dp"
-            android:layout_height="104dp">
+            android:layout_height="104dp"
+        app:cardBackgroundColor="#141416"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="5dp"
+        android:padding="8dp">
 
             <ImageView
                 android:id="@+id/download_header_poster"

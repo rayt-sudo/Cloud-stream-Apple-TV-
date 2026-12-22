@@ -923,7 +923,7 @@ https://developer.android.com/design/ui/tv/samples/jet-fit
                             android:layout_height="wrap_content"
                             android:layout_marginEnd="10dp"
                             android:visibility="gone"
-                            app:cardCornerRadius="@dimen/rounded_image_radius">
+                            app:cardCornerRadius="14dp">
 
 
                             <ImageView

@@ -100,7 +100,11 @@
                 android:paddingEnd="@dimen/preference_seekbar_padding_horizontal"
                 android:paddingTop="@dimen/preference_seekbar_padding_vertical"
                 android:paddingBottom="@dimen/preference_seekbar_padding_vertical"
-                android:background="@null"/>
+                android:background="@null"
+        android:progressTint="#FFFFFF" 
+        android:progressBackgroundTint="#33FFFFFF" 
+        android:thumbTint="#FFFFFF" 
+        android:maxHeight="4dp" />
 
             <!-- If the value is shown, we reserve a minimum width of 36dp to allow for consistent
             seekbar width for smaller values. If the value is ~4 or more digits, it will expand

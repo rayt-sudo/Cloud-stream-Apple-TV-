@@ -55,14 +55,18 @@
             app:cornerRadius="4dp"
             app:icon="@drawable/ic_baseline_skip_next_24"
             app:iconTint="@color/textColor"
-            app:rippleColor="?attr/colorPrimary"
+            app:rippleColor="#FFFFFF"
             tools:visibility="visible" />
 
         <ProgressBar
             android:id="@+id/main_load"
             android:layout_width="50dp"
             android:layout_height="50dp"
-            android:layout_gravity="center" />
+            android:layout_gravity="center" 
+        android:progressTint="#FFFFFF" 
+        android:progressBackgroundTint="#33FFFFFF" 
+        app:trackTint="#33FFFFFF" 
+        app:scrubberTint="#FFFFFF" />
 
         <FrameLayout
             android:id="@+id/video_go_back_holder_holder"

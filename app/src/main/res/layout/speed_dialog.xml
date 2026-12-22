@@ -54,7 +54,7 @@
             app:thumbColor="?attr/white"
             app:tickVisible="false"
             app:trackColorActive="?attr/white"
-            app:trackColorInactive="?attr/primaryGrayBackground">
+            app:trackColorInactive="#000000">
 
             <requestFocus />
         </com.google.android.material.slider.Slider>

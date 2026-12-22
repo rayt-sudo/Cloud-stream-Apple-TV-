@@ -7,12 +7,18 @@
     android:layout_width="wrap_content"
 
     android:layout_height="wrap_content"
-    android:layout_marginBottom="10dp"
+    android:layout_marginBottom="5dp"
     android:foreground="@drawable/outline_drawable"
     android:nextFocusRight="@id/download_button"
-    app:cardBackgroundColor="?attr/boxItemBackground"
+    app:cardBackgroundColor="#141416"
 
-    app:cardCornerRadius="@dimen/rounded_image_radius">
+    app:cardCornerRadius="20dp"
+        android:background="#000000"
+        app:cardElevation="0dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="5dp"
+        android:padding="8dp">
 
     <LinearLayout
         android:id="@+id/episode_holder"
@@ -27,11 +33,19 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal">
-            <!--app:cardCornerRadius="@dimen/roundedImageRadius"-->
+            <!--app:cardCornerRadius="14dp"-->
             <androidx.cardview.widget.CardView
                 android:layout_width="126dp"
                 android:layout_height="72dp"
-                android:foreground="@drawable/outline_drawable">
+                android:foreground="@drawable/outline_drawable"
+        app:cardBackgroundColor="#141416"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="0dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="5dp"
+        android:padding="8dp">
 
                 <ImageView
                     android:id="@+id/episode_poster"

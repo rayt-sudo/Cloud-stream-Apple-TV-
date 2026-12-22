@@ -3,7 +3,7 @@
         android:orientation="vertical"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:background="?attr/primaryBlackBackground">
+        android:background="#000000">
 
     <ImageView
             android:id="@+id/imgPoster"
@@ -12,6 +12,6 @@
             android:scaleType="fitCenter"
             android:adjustViewBounds="true"
             android:src="@drawable/default_cover"
-            android:background="?attr/primaryGrayBackground"
+            android:background="#141416"
             android:contentDescription="@string/poster_image" />
 </LinearLayout>

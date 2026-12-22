@@ -138,23 +138,63 @@
         <item name="colorOnPrimary">@color/whiteText</item>
     </style>
 
-    <style name="DubButton" parent="@style/SearchBox">
-        <item name="android:text">@string/app_dubbed_text</item>
-        <!-- Background is set programmatically -->
-        <item name="textColor">?attr/primaryGrayBackground</item>
-        <item name="android:textColor">?attr/primaryGrayBackground</item>
+    <style name="DubButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/rtv_badge_bg</item>
+        <item name="android:paddingLeft">6dp</item>
+        <item name="android:paddingRight">6dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        
     </style>
 
-    <style name="SubButton" parent="@style/SearchBox">
-        <item name="android:text">@string/app_subbed_text</item>
+    <style name="SubButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/rtv_badge_bg</item>
+        <item name="android:paddingLeft">6dp</item>
+        <item name="android:paddingRight">6dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        
     </style>
-    <style name="EpisodeTextButton" parent="@style/SearchBox">
-        <item name="android:text">@string/episode_text</item>
+    <style name="EpisodeTextButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/rtv_badge_bg</item>
+        <item name="android:paddingLeft">6dp</item>
+        <item name="android:paddingRight">6dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        
     </style>
 
-    <!--<style name="RatingButton" parent="@style/SearchBox">
-        <item name="android:background">@drawable/rating_bg_color</item>
-        <item name="android:textColor">@color/ratingColor</item>
+    <!--<style name="RatingButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/rtv_badge_bg</item>
+        <item name="android:paddingLeft">6dp</item>
+        <item name="android:paddingRight">6dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="drawableEndCompat">@drawable/kid_star_24px</item><item name="drawableTint">#FFFFFF</item><item name="drawableSize">11dp</item>
     </style>-->
 
     <style name="RatingButton" parent="@style/SearchBox">
@@ -165,9 +205,19 @@
         <item name="drawableEndCompat">@drawable/kid_star_24px</item>
     </style>
 
-    <style name="TypeButton" parent="@style/SearchBox">
+    <style name="TypeButton">
         <item name="android:layout_width">wrap_content</item>
-        <item name="android:text">@string/quality_hd</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/rtv_badge_bg</item>
+        <item name="android:paddingLeft">6dp</item>
+        <item name="android:paddingRight">6dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        
     </style>
 
     <style name="LightMode">
@@ -664,15 +714,15 @@
     <style name="WatchHeaderText">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:textColor">?attr/textColor</item>
+        <item name="android:textColor">#FFFFFF</item>
         <item name="android:gravity">center_vertical</item>
-        <item name="android:textSize">18sp</item>
-        <item name="android:layout_marginEnd">50dp</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:layout_marginEnd">12dp</item>
         <item name="android:textStyle">bold</item>
     </style>
 
     <style name="SearchBox">
-        <item name="android:background">@drawable/bg_color_both</item>
+        <item name="android:background">@drawable/rtv_search_pill</item>
         <item name="android:minWidth">40dp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:gravity">center</item>
@@ -712,11 +762,11 @@
     </style>
 
     <style name="WhiteButton" parent="NiceButton">
-        <item name="strokeColor">?attr/iconGrayBackground</item>
-        <item name="backgroundTint">?attr/textColor</item>
-        <item name="iconTint">?attr/iconGrayBackground</item>
-        <item name="android:textColor">?attr/iconGrayBackground</item>
-        <item name="rippleColor">?attr/primaryBlackBackground</item>
+        <item name="strokeColor">#00000000</item>
+        <item name="backgroundTint">#FFFFFF</item>
+        <item name="iconTint">#000000</item>
+        <item name="android:textColor">#000000</item>
+        <item name="rippleColor">#22000000</item>
     </style>
     <!-- This is so shit, because android has no native way to either changing the layout (android:layout) or changing the layout_height for no reason.
     So the only way to shrink the buttons is by using insetTop+insetBottom along with the drawable.

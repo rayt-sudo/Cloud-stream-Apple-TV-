@@ -19,5 +19,12 @@ class HomeScrollTransformer : ViewPager2.PageTransformer {
             padding, 0,
             -padding, 0
         )
+        val absPos = kotlin.math.abs(position)
+        page.cameraDistance = 8000f * page.resources.displayMetrics.density
+        page.rotationY = -position * 14f
+        val scale = 0.92f + (1f - absPos).coerceIn(0f, 1f) * 0.08f
+        page.scaleX = scale
+        page.scaleY = scale
+        page.alpha = 0.70f + (1f - absPos).coerceIn(0f, 1f) * 0.30f
     }
 }

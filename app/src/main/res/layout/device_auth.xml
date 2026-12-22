@@ -39,7 +39,7 @@
             android:adjustViewBounds="true"
             android:layout_gravity="center_horizontal"
             android:visibility="visible"
-            android:background="?attr/primaryGrayBackground"
+            android:background="#000000"
             android:contentDescription="@string/qr_image"
             tools:visibility="visible"
             tools:src="@drawable/example_qr" />

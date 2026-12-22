@@ -27,7 +27,7 @@
             android:layout_width="100dp"
             android:layout_height="100dp"
             android:layout_gravity="center"
-            android:backgroundTint="?attr/primaryGrayBackground"
+            android:backgroundTint="#000000"
             android:foreground="@drawable/rounded_outline"
             android:duplicateParentState="true"
             app:cardCornerRadius="100dp"

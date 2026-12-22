@@ -6,7 +6,7 @@
     android:id="@+id/extensions_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="?attr/primaryGrayBackground"
+    android:background="#000000"
     android:orientation="vertical">
 
     <com.google.android.material.appbar.AppBarLayout
@@ -18,13 +18,14 @@
             android:id="@+id/settings_toolbar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="?attr/primaryGrayBackground"
+            android:background="#000000"
             android:paddingTop="@dimen/navbar_height"
             app:layout_scrollFlags="scroll|enterAlways"
             app:menu="@menu/repository_search"
             app:navigationIconTint="?attr/iconColor"
             app:titleTextColor="?attr/textColor"
-            tools:title="Overlord" />
+            tools:title="Overlord" 
+        android:elevation="0dp" />
 
     </com.google.android.material.appbar.AppBarLayout>
 
@@ -67,7 +68,8 @@
         android:background="?attr/primaryBlackBackground"
         android:gravity="center"
         android:orientation="vertical"
-        tools:visibility="gone">
+        tools:visibility="gone"
+        android:textColor="#FFFFFF">
 
         <ImageView
             android:layout_width="30dp"
@@ -96,7 +98,7 @@
         android:layout_width="match_parent"
         android:layout_height="80dp"
         android:layout_gravity="bottom"
-        android:background="?attr/primaryGrayBackground"
+        android:background="#141416"
         android:baselineAligned="false"
         android:focusable="true"
         android:foreground="@drawable/outline_drawable"
@@ -256,10 +258,12 @@
         android:foreground="@drawable/outline_drawable"
         android:nextFocusDown="@id/plugin_storage_appbar"
         android:text="@string/add_repository"
-        android:textColor="?attr/textColor"
+        android:textColor="#FFFFFF"
         android:translationY="-80dp"
         app:icon="@drawable/ic_baseline_add_24"
-        tools:ignore="ContentDescription" />
+        tools:ignore="ContentDescription" 
+        android:backgroundTint="#1C1C1E" 
+        app:iconTint="#FFFFFF" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
 

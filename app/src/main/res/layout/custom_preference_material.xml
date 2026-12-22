@@ -19,13 +19,17 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:minHeight="?android:attr/listPreferredItemHeightSmall"
+    android:minHeight="56dp"
     android:gravity="center_vertical"
     android:paddingStart="?android:attr/listPreferredItemPaddingStart"
     android:paddingEnd="?android:attr/listPreferredItemPaddingEnd"
-    android:background="?attr/focusBackground"
+    android:background="@drawable/rtv_card_surface"
     android:clipToPadding="false"
-    android:baselineAligned="false">
+    android:baselineAligned="false"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginBottom="3dp">
 
     <include layout="@layout/image_frame"/>
 

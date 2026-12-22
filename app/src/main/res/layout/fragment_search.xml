@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:layout_marginTop="@dimen/navbar_height"
-    android:background="?attr/primaryGrayBackground"
+    android:background="#000000"
     tools:context=".ui.search.SearchFragment">
 
     <LinearLayout
@@ -19,7 +19,7 @@
         android:layout_height="wrap_content"
         android:orientation="vertical"
         android:paddingBottom="10dp"
-        android:background="?attr/primaryGrayBackground">
+        android:background="#000000">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -72,7 +72,8 @@
                         app:queryHint="@string/search_hint"
                         app:searchIcon="@drawable/search_icon"
                         app:closeIcon="@drawable/ic_baseline_close_24"
-                        tools:ignore="RtlSymmetry">
+                        tools:ignore="RtlSymmetry"
+        android:background="@drawable/rtv_search_pill">
 
                         <requestFocus />
 
@@ -166,7 +167,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="100dp"
-        android:background="?attr/primaryGrayBackground"
+        android:background="#000000"
         android:elevation="8dp"
         android:visibility="gone"
         tools:listitem="@layout/search_suggestion_item" />

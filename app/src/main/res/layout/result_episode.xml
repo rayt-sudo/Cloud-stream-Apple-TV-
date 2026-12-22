@@ -5,15 +5,20 @@
     android:id="@+id/episode_holder"
 
     android:layout_width="match_parent"
-    android:layout_height="50dp"
+    android:layout_height="wrap_content"
     android:layout_marginBottom="5dp"
 
     android:nextFocusRight="@id/download_button"
-    app:cardBackgroundColor="@color/transparent"
-    app:cardCornerRadius="@dimen/rounded_image_radius"
+    app:cardBackgroundColor="#141416"
+    app:cardCornerRadius="16dp"
     app:cardElevation="0dp"
     android:foreground="@drawable/outline_drawable"
-    >
+    
+        android:background="#000000"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="5dp"
+        android:padding="6dp">
     <!--
         android:nextFocusLeft="@id/result_episode_download"
         -->

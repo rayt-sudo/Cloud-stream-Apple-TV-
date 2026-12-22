@@ -24,7 +24,7 @@
             <androidx.cardview.widget.CardView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                app:cardCornerRadius="@dimen/rounded_image_radius">
+                app:cardCornerRadius="14dp">
 
                 <ImageView
                     android:id="@+id/resultview_preview_poster"

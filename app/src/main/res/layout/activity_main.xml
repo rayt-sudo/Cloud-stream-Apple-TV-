@@ -6,7 +6,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|keyboard|navigation"
-    android:paddingTop="0dp">
+    android:paddingTop="0dp"
+        android:background="#000000">
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
@@ -16,7 +17,7 @@
             android:id="@+id/nav_rail_view"
             android:layout_width="@dimen/nav_rail_view_width"
             android:layout_height="match_parent"
-            android:background="?attr/primaryGrayBackground"
+            android:background="#000000"
             android:descendantFocusability="afterDescendants"
             app:itemIconTint="@color/item_select_color"
             app:itemTextColor="@color/item_select_color"
@@ -36,14 +37,17 @@
                   -->
         <com.google.android.material.bottomnavigation.BottomNavigationView
             android:id="@+id/nav_view"
-            android:layout_height="@dimen/nav_view_height"
             android:layout_width="0dp"
-            app:labelVisibilityMode="unlabeled"
-            android:background="?attr/primaryGrayBackground"
-
+            android:layout_height="64dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/rtv_nav_capsule"
+            android:elevation="12dp"
+            app:labelVisibilityMode="labeled"
             app:itemIconTint="@color/item_select_color"
             app:itemTextColor="@color/item_select_color"
-
+            app:itemBackground="@drawable/rtv_nav_item_bg"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintLeft_toLeftOf="parent"
             app:layout_constraintRight_toRightOf="parent"
@@ -78,7 +82,7 @@
                 android:visibility="gone"
 
                 app:castControlButtons="@array/cast_mini_controller_control_buttons"
-                app:customCastBackgroundColor="?attr/primaryGrayBackground"
+                app:customCastBackgroundColor="#000000"
                 tools:ignore="FragmentTagUsage" />
         </LinearLayout>
     </androidx.constraintlayout.widget.ConstraintLayout>

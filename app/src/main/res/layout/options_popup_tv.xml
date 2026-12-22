@@ -13,9 +13,9 @@
             android:layout_height="180dp"
             android:layout_marginBottom="2dp"
             android:elevation="10dp"
-            app:cardCornerRadius="@dimen/rounded_image_radius"
+            app:cardCornerRadius="14dp"
             android:id="@+id/background_card"
-            app:cardBackgroundColor="?attr/primaryGrayBackground">
+            app:cardBackgroundColor="#000000">
 
         <ImageView
                 android:duplicateParentState="true"

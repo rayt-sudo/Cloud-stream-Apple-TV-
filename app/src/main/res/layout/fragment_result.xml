@@ -6,7 +6,7 @@
     style="@style/DarkFragment"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="?attr/primaryBlackBackground"
+    android:background="#000000"
     android:clickable="true"
     android:focusable="true">
 
@@ -131,7 +131,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:clipToPadding="false"
-            android:paddingBottom="100dp">
+            android:paddingBottom="100dp"
+        android:background="#000000">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -172,7 +173,7 @@
 
                 <!--
                 <FrameLayout
-                        android:background="?attr/primaryGrayBackground"
+                        android:background="#141416"
                         android:paddingStart="@dimen/result_padding"
                         android:paddingEnd="@dimen/result_padding"
                         android:layout_width="match_parent"
@@ -192,7 +193,8 @@
                             android:layout_gravity="center_vertical|start"
                             android:src="@drawable/ic_baseline_arrow_back_24"
                             android:contentDescription="@string/go_back"
-                            app:tint="?attr/white" />
+                            app:tint="#FFFFFF" 
+        android:tint="#FFFFFF" />
 
                     <LinearLayout
                             android:gravity="end"
@@ -227,7 +229,8 @@
                                 android:src="@drawable/ic_outline_share_24"
                                 android:layout_gravity="end|center_vertical"
                                 android:contentDescription="@string/result_share"
-                                app:tint="?attr/textColor" />
+                                app:tint="#FFFFFF" 
+        android:tint="#FFFFFF" />
 
                         <ImageView
                                 android:nextFocusUp="@id/result_back"
@@ -339,7 +342,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:visibility="gone"
-                            app:cardCornerRadius="@dimen/rounded_image_radius">
+                            app:cardCornerRadius="14dp">
 
                             <ImageView
                                 android:id="@+id/result_poster"
@@ -712,7 +715,11 @@
                                     android:nextFocusDown="@id/result_download_movie"
                                     android:text="@string/play_movie_button"
                                     android:visibility="visible"
-                                    app:icon="@drawable/ic_baseline_play_arrow_24">
+                                    app:icon="@drawable/ic_baseline_play_arrow_24"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#000000"
+        app:iconTint="#000000"
+        app:cornerRadius="24dp">
 
                                     <requestFocus />
 
@@ -812,7 +819,11 @@
                                     android:paddingEnd="5dp"
                                     android:visibility="gone"
                                     tools:text="50-100"
-                                    tools:visibility="visible" />
+                                    tools:visibility="visible" 
+        android:backgroundTint="#FFFFFF" 
+        android:textColor="#000000" 
+        app:iconTint="#000000" 
+        app:cornerRadius="24dp" />
 
                                 <com.google.android.material.button.MaterialButton
                                     android:id="@+id/result_dub_select"
@@ -969,7 +980,7 @@
     <androidx.cardview.widget.CardView
             android:layout_width="100dp"
             android:layout_height="150dp"
-            app:cardCornerRadius="@dimen/roundedImageRadius"
+            app:cardCornerRadius="14dp"
             android:elevation="10dp"
     >
         <ImageView

@@ -6,7 +6,8 @@
     android:layout_width="match_parent"
 
     android:layout_height="match_parent"
-    tools:context=".ui.home.HomeFragment">
+    tools:context=".ui.home.HomeFragment"
+        android:background="#000000">
 
     <FrameLayout
         android:id="@+id/home_loading"
@@ -195,7 +196,8 @@
         android:nextFocusLeft="@id/nav_rail_view"
         app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
         tools:listitem="@layout/homepage_parent"
-        tools:visibility="gone" />
+        tools:visibility="gone" 
+        android:background="#000000" />
 
     <TextClock
             android:id="@+id/home_clock"
@@ -205,6 +207,7 @@
 
     <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
         android:id="@+id/home_api_fab"
+        android:backgroundTint="#1C1C1E"
         style="@style/ExtendedFloatingActionButton"
         android:text="@string/home_source"
         android:textColor="?attr/textColor"
